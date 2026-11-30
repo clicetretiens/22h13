@@ -179,6 +179,10 @@
   .retour-col:hover{color:#fff}
   .hero .retour-col{position:absolute;top:14px;left:14px;z-index:2}
   @media (max-aspect-ratio: 1/1){.hero{padding-top:calc(5vh + 34px)}}
+.sn-blocs{display:grid;grid-template-columns:1fr 1fr;gap:14px}.sn-bloc:last-child{grid-column:1/-1}
+.sn-bloc{padding:16px 18px;border:1px solid rgba(255,255,255,.14);border-radius:4px;line-height:1.6;font-size:.95em}
+.sn-bloc b{display:block;font-weight:400;font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--texte-doux);margin-bottom:6px}
+@media(max-width:760px){.sn-blocs{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -328,15 +332,7 @@
   <p>Pour une commune, c'est l'occasion d'ouvrir un espace souvent fermé et d'offrir une soirée rare : profonde sans être austère, exigeante sans être élitiste. L'ambition est double — donner une création originale, et mettre en valeur le patrimoine de ceux qui nous accueillent.</p>
 
   <h3>En pratique</h3>
-  <dl class="pratique">
-    <dt>Durée</dt><dd>15 pièces, environ 1h15</dd>
-    <dt>Formation</dt><dd>Chœur de femmes, 2 solistes — mezzo-soprano et baryton — et piano</dd>
-    <dt>Musique</dt><dd>Musique originale de Samuel Zaroukian</dd>
-    <dt>Jauge</dt><dd>De 60 à 200 personnes selon le lieu</dd>
-    <dt>Lieux</dt><dd>Église, chapelle, temple, chai, cave ou salon de château</dd>
-    <dt>Autonomie</dt><dd>Spectacle autonome en son et en lumière : nous venons avec notre matériel.</dd>
-    <dt>Technique</dt><dd>Dispositif léger et nomade : un piano ou un clavier, 2 micros pour les solistes, le chœur sans amplification. La lumière reste basse d'un bout à l'autre.</dd>
-  </dl>
+  <div class="sn-blocs"><div class="sn-bloc"><b>Le spectacle</b>15 pièces, environ 1h15<br>Chœur de femmes, 2 solistes — mezzo-soprano et baryton — et piano<br>Musique originale de Samuel Zaroukian</div><div class="sn-bloc"><b>Les lieux</b>Église, chapelle, temple, chai, cave ou salon de château<br>De 60 à 200 personnes selon le lieu</div><div class="sn-bloc"><b>Technique</b>Spectacle autonome en son et en lumière : nous venons avec notre matériel.<br>Dispositif léger et nomade : un piano ou un clavier, 2 micros pour les solistes, le chœur sans amplification. La lumière reste basse d'un bout à l'autre.</div></div>
 
   <h3>Contact</h3>
   <div class="contact"><div class="bloc">
