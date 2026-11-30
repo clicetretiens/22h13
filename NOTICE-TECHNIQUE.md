@@ -11,7 +11,7 @@ Cette notice s'adresse à toute personne qui reprendrait la gestion du site (inf
 - **Technique** : site statique, uniquement du HTML, du CSS et un peu de JavaScript écrits à la main. Pas de CMS, pas de base de données, pas d'étape de compilation, pas de dépendance à installer.
 - **Hébergement** : GitHub Pages, gratuit, depuis le dépôt GitHub `clicetretiens/22h13`, branche `main`, à la racine.
 - **Nom de domaine** : 22h13.fr, chez OVH.
-- **Statut** : phase de test, le site n'est **pas indexé** par les moteurs de recherche (voir §5).
+- **Statut** : ouvert aux moteurs de recherche depuis le 30/11/2026 (voir §5).
 
 Pour modifier le site, il suffit de modifier un fichier HTML et de le pousser sur la branche `main` : GitHub Pages republie en 1 minute environ.
 
@@ -44,7 +44,9 @@ Le compte GitHub `clicetretiens` héberge aussi d'autres projets de Samuel (`cli
 ├── cotonn/             Cotonn
 ├── samuel/             Page de Samuel Zaroukian
 ├── amelie/             Page d'Amélie Zaroukian
-├── robots.txt          Disallow: / (phase de test)
+├── robots.txt          Allow: / + adresse du sitemap
+├── sitemap.xml         liste des pages pour les moteurs de recherche
+├── google363f85fc4acbad99.html   validation Google Search Console (à garder)
 ├── CNAME               22h13.fr (nécessaire à GitHub Pages pour le domaine)
 └── .nojekyll           Empêche GitHub Pages de traiter le site avec Jekyll
 ```
@@ -62,12 +64,16 @@ Chaque page est autonome : son CSS et son JavaScript sont écrits dans le fichie
 
 Rien d'autre : pas de statistiques, pas de cookies, pas de formulaire.
 
-## 5. Ouverture aux moteurs de recherche
+## 5. Moteurs de recherche
 
-Le site est volontairement caché à Google tant que les textes ne sont pas tous relus. Quand les responsables le demanderont :
+Le site est ouvert aux moteurs de recherche depuis le 30/11/2026 :
 
-1. remplacer le contenu de `robots.txt` par `User-agent: *` / `Allow: /` ;
-2. retirer de **chaque** page HTML la ligne `<meta name="robots" content="noindex, nofollow">`.
+- `robots.txt` autorise tout le site et indique l'adresse du plan du site (`sitemap.xml`) ;
+- chaque page a une adresse de référence (`<link rel="canonical">`), un titre et une description ; l'accueil et les pages d'Amélie et de Samuel contiennent des données structurées (schema.org) ;
+- le site est déclaré dans la **Google Search Console** (compte Google de Samuel, propriété « préfixe de l'URL » https://22h13.fr), validée par le fichier `google363f85fc4acbad99.html` : **ne pas le supprimer**, sinon Google retire la validation ;
+- `artistes.html` est une simple redirection vers `collectif.html#equipe` et reste en `noindex`.
+
+**Ajouter une page** : l'ajouter aussi dans `sitemap.xml`, avec sa balise canonical.
 
 ## 6. Nom de domaine et DNS (OVH)
 
