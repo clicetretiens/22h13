@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Silent Word — gospel et chants de Noël en duo</title>
+<meta name="description" content="Gospel, negro spirituals et chants de Noël revisités à 2 voix et un clavier : un concert intimiste pour les chapelles, les églises et les petites salles.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Collectif 22h13min">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Silent Word — gospel et chants de Noël en duo">
+<meta property="og:description" content="Gospel, negro spirituals et chants de Noël revisités à 2 voix et un clavier : un concert intimiste pour les chapelles, les églises et les petites salles.">
+<meta property="og:url" content="https://22h13.fr/silent-word/">
+<meta property="og:image" content="https://22h13.fr/img/partage/silent-word.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Josefin+Sans:wght@400;600&family=Nunito:ital,wght@0,400;0,800;1,400&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box} html,body{margin:0}
+body{min-height:100svh;display:flex;flex-direction:column;font-size:18px;line-height:1.6;background:#16163A;color:#F3ECF7;font-family:'Nunito',sans-serif}
+img{display:block;max-width:100%}
+a{color:#F4C77E}
+nav.haut{flex:0 0 auto;position:relative;display:flex;align-items:center;justify-content:center;gap:14px;padding:10px 22px;min-height:52px;flex-wrap:wrap;background:#0E0E2A;border-bottom:1px solid rgba(160,230,200,.25)}
+nav.haut a{color:#F3ECF7}
+nav.haut ul{list-style:none;margin:0;padding:0;display:flex;gap:10px 26px;flex-wrap:wrap;justify-content:center}
+nav.haut ul a{text-decoration:none;font-family:'Josefin Sans',sans-serif;font-size:15px;letter-spacing:.12em;text-transform:uppercase;opacity:.85}
+nav.haut ul a[aria-current]{opacity:1;color:#9FE6C6;border-bottom:2px solid #9FE6C6}
+nav.haut .col,.retour-col{background:#C0295E;color:#FFF3DC!important;opacity:1;padding:6px 12px;border-radius:3px;font-family:Arial,sans-serif;font-weight:600;font-size:12px;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;white-space:nowrap;box-shadow:0 0 0 2px #FFF3DC}
+nav.haut .col{position:absolute;left:22px;top:50%;transform:translateY(-50%)}
+main{flex:1 1 auto;display:flex;flex-direction:column;background:radial-gradient(ellipse at 20% 0%,rgba(120,230,180,.10),transparent 55%),radial-gradient(ellipse at 85% 10%,rgba(190,130,220,.14),transparent 55%)}
+.vue{display:none;flex:1 1 auto;flex-direction:column}
+.vue.active{display:flex}
+.vue .dedans{flex:1 1 auto;display:flex;flex-direction:column;justify-content:center;width:100%;max-width:900px;margin:0 auto;padding:34px 24px}
+.suite{display:flex;justify-content:space-between;max-width:900px;width:100%;margin:0 auto;padding:12px 24px 18px}
+.suite a{text-decoration:none;font-family:'Josefin Sans',sans-serif;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:#9FE6C6}
+.suite .vide{visibility:hidden}
+body.sur-accueil nav.haut{display:none}
+.vue.accueil .dedans{max-width:none;padding:0}
+h1,h2{font-family:'Cormorant Garamond',serif;font-weight:600;color:#FFF8E7;margin:0 0 14px}
+h2{font-size:44px;line-height:1.1;align-self:flex-start;border-bottom:1px solid #9FE6C6;padding-bottom:4px}
+.vue:not(.accueil) p:not([class]){text-align:justify;-webkit-hyphens:auto;hyphens:auto}
+.accroche{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:28px;line-height:1.2;color:#C9A8E6;margin:0 0 14px}
+.credit{font-style:italic;font-size:15px;color:#9FE6C6;margin-top:14px}
+.hero{position:relative;flex:1;min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;text-align:center;overflow:hidden;background:#16163A url('fond.jpg') center bottom/cover no-repeat}
+.hero .retour-col{position:absolute;top:14px;left:14px;z-index:5}
+.hero .titre{position:relative;z-index:2;padding:9vh 16px 0}
+.hero h1{font-size:clamp(64px,12vw,128px);line-height:.95;margin:0;font-weight:500;letter-spacing:.04em;text-shadow:0 0 30px rgba(160,230,200,.35)}
+.hero .sous{margin:12px 0 0;font-family:'Josefin Sans',sans-serif;font-size:clamp(14px,2vw,19px);letter-spacing:.24em;text-transform:uppercase;color:#E8DDF2}
+.hero .menu{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:26px 0 0}
+.hero .menu a{text-decoration:none;padding:8px 18px;border-radius:30px;border:1px solid rgba(255,248,231,.6);background:rgba(14,14,42,.45);color:#FFF8E7;font-family:'Josefin Sans',sans-serif;font-size:14px;letter-spacing:.12em;text-transform:uppercase}
+.hero .menu a:hover{background:#F4C77E;color:#16163A;border-color:#F4C77E}
+.repertoire{columns:2;column-gap:36px;list-style:none;margin:6px 0 0;padding:0}
+.repertoire li{break-inside:avoid;padding:7px 0 7px 26px;position:relative;border-bottom:1px dotted rgba(243,236,247,.2);font-family:'Cormorant Garamond',serif;font-size:22px;line-height:1.25}
+.repertoire li::before{content:'✦';position:absolute;left:2px;top:9px;font-size:13px;color:#9FE6C6}
+.repertoire li.noel::before{color:#F4C77E}
+.legende{font-size:14px;opacity:.8;margin-top:14px}.legende span{color:#F4C77E}
+.blocs{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:14px}
+.bloc{padding:14px 16px;background:rgba(255,255,255,.06);border-left:3px solid #9FE6C6;border-radius:4px;line-height:1.55}
+.bloc b{display:block;font-family:'Josefin Sans',sans-serif;font-weight:600;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#9FE6C6;margin-bottom:4px}
+.tarif-bloc{margin:6px 0 14px;padding:14px 16px;border:1px dashed #F4C77E;border-radius:10px;background:rgba(244,199,126,.08)}
+.tarif-bloc .tb-t{display:block;font-family:'Josefin Sans',sans-serif;font-weight:600;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#F4C77E}
+.tarif-bloc .tarif{display:block;font-family:'Cormorant Garamond',serif;font-weight:600;font-size:30px;color:#FFF8E7}
+.tarif-bloc .hors-frais{display:block;font-size:13px;opacity:.75;margin-top:2px}
+.tarif-bloc .tb-c{display:block;margin-top:8px}.tarif-bloc .tb-c a{font-weight:700}
+.pied-col{display:block;text-align:center;font-size:12px;margin-top:20px;color:#9FE6C6}
+@media(max-width:900px){nav.haut{flex-direction:column;gap:8px;padding:10px 14px}nav.haut .col{position:static;transform:none;align-self:flex-start}}
+@media(max-width:640px){.blocs{grid-template-columns:1fr}.repertoire{columns:1}nav.haut ul{gap:12px}nav.haut ul a{font-size:13px}.vue .dedans{padding:22px 18px}.hero .titre{padding-top:11vh}}
+</style>
+</head>
+<body>
+<nav class="haut"><a class="col" href="../projets.html">← Les projets</a><ul><li><a href="#accueil">Accueil</a></li><li><a href="#concert">Le concert</a></li><li><a href="#programme">Au programme</a></li><li><a href="#pratique">En pratique</a></li></ul></nav>
+<main>
+<section id="accueil" class="vue accueil"><div class="dedans"><div class="hero" role="img" aria-label="Ciel d'hiver traversé d'aurores boréales au-dessus d'une petite chapelle éclairée"><a class="retour-col" href="../projets.html">← Les projets</a><div class="titre"><h1>Silent Word</h1><p class="sous">Gospel et chants de Noël, en duo</p><div class="menu"><a href="#concert">Le concert</a><a href="#programme">Au programme</a><a href="#pratique">En pratique</a></div></div></div></div></section>
+<section id="concert" class="vue"><div class="dedans"><h2>Le concert</h2><p class="accroche">Un gospel tendre et intime, au cœur de l'hiver.</p><p>Silent Word, c'est le duo de Noël d'Amélie et Samuel Zaroukian. Musiciens et couple dans la vie, ils partagent leur amour du gospel et des negro spirituals au moment des fêtes, cette période qui ramène à l'enfance et aux soirées en famille, au coin du feu.</p><p>Les grands gospels et quelques chants de Noël, revisités à leur manière&nbsp;: 2 voix, un clavier, et de la place pour l'improvisation. Un moment de recueillement, mais aussi de joie, à partager avec le public.</p><p>Un concert pensé pour les petites chapelles, les églises et les mairies, au plus près du public. Il peut se jouer toute l'année, mais il prend tout son sens à l'approche de Noël.</p><p class="credit">Silent Word · Collectif 22h13min</p></div></section>
+<section id="programme" class="vue"><div class="dedans"><h2>Au programme</h2><p class="accroche">Extraits du répertoire.</p><ul class="repertoire"><li>Moving On</li><li>My Lord, What a Morning</li><li>Song of Freedom</li><li class="noel">Children, Go Where I Send Thee</li><li class="noel">Go Tell It on the Mountain</li><li class="noel">Silent Night</li><li>Ride On, King Jesus</li><li>Swing Down</li><li>Let It Shine</li><li>Kumbaya</li><li>Down in the River to Pray</li><li>Wade in the Water</li><li>Down by the Riverside</li><li>Deep River</li><li>Jesus Is a Rock</li><li>I Couldn't Keep It to Myself</li></ul><p class="legende"><span>✦</span> Chants de Noël</p></div></section>
+<section id="pratique" class="vue"><div class="dedans"><h2>En pratique</h2><div class="blocs"><div class="bloc"><b>Le concert</b>Gospel, negro spirituals et chants de Noël<br>Concert intimiste<br>Créé en 2016</div><div class="bloc"><b>Sur scène</b>Amélie Zaroukian (chant)<br>Samuel Zaroukian (chant, clavier)</div><div class="bloc"><b>Les lieux</b>Petites chapelles, églises, mairies, petites salles<br>De préférence à l'approche des fêtes</div><div class="bloc"><b>Technique</b>Autonomes avec notre matériel (clavier et son)</div></div><div class="tarif-bloc"><b class="tb-t">Faire venir Silent Word</b><span class="tarif">600 € TTC le concert</span><span class="hors-frais">Spectacle entièrement autonome. Tarif hors frais de déplacement (kilomètres, location de véhicule si besoin), de repas et, pour les lieux éloignés, d'hébergement. Un petit catering est apprécié&nbsp;: eau, café, quelques fruits.</span><span class="tb-c">Une chapelle, une veillée, une fête de fin d'année&nbsp;? Écrivez au Collectif&nbsp;: <a href="mailto:22h13min@gmail.com">22h13min@gmail.com</a>.</span></div><span class="pied-col"><a href="../index.html" style="color:inherit;text-decoration:none">Collectif 22h13min · 22h13.fr</a> · <a href="../mentions-legales.html" style="color:inherit">Mentions légales</a></span></div></section>
+</main>
+
+<script>
+(function(){
+  var vues=[].slice.call(document.querySelectorAll('.vue')), ordre=vues.map(function(v){return v.id}), noms={};
+  document.querySelectorAll('nav.haut ul a').forEach(function(a){noms[a.getAttribute('href').slice(1)]=a.textContent});
+  vues.forEach(function(v,i){ if(v.id==='accueil')return;
+    var d=document.createElement('div');d.className='suite';var p=ordre[i-1],n=ordre[i+1];
+    var ap=document.createElement('a');ap.href='#'+p;ap.textContent='← '+(p==='accueil'?'Accueil':noms[p]);
+    var an=document.createElement('a');if(n){an.href='#'+n;an.textContent=noms[n]+' →'}else{an.className='vide';an.textContent='.'}
+    d.appendChild(ap);d.appendChild(an);v.appendChild(d)});
+  function afficher(){var id=(location.hash||'').slice(1);if(ordre.indexOf(id)<0)id='accueil';
+    vues.forEach(function(v){v.classList.toggle('active',v.id===id)});
+    document.querySelectorAll('nav.haut ul a').forEach(function(a){if(a.getAttribute('href')==='#'+id)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
+    document.body.classList.toggle('sur-accueil',id==='accueil');window.scrollTo(0,0)}
+  addEventListener('hashchange',afficher);afficher();
+})();
+</script>
+
+</body>
+</html>
